@@ -1,0 +1,32 @@
+.container {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.appHeader { margin-bottom: 1.25rem; }
+.appHeader h1 { margin: 0; font-size: 1.6rem; }
+.footer { margin-top: 2rem; color: var(--muted); text-align: center; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(2,6,23,0.6);
+}
+.cardHeader { padding: 0.9rem 1rem; border-bottom: 1px solid rgba(255,255,255,0.02); }
+.cardHeader h2 { margin: 0; font-size: 1.05rem; }
+.cardBody { padding: 1rem; }
+
+.actions { margin-top: 1rem; display: flex; gap: 0.5rem; justify-content: flex-start; }
+
+.formRow.twoCol { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+@media (max-width: 520px) {
+  .formRow.twoCol { grid-template-columns: 1fr; }
+}
